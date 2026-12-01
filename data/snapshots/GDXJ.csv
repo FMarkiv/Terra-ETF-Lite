@@ -14324,3 +14324,163 @@ as_of_date,etf_ticker,constituent_ticker,constituent_name,isin,sedol,shares_held
 2026-11-26,GDXJ,FFX AU,Firefinch Ltd,AU0000114522,,54133739.0,36.0,0.0,AUD,Materials,Australia,Stock,equity,web_csv
 2026-11-26,GDXJ,VGCX CN,Victoria Gold Corp/Vancouver,CA92625W5072,,1722275.0,1.0,0.0,CAD,Materials,Canada,Stock,equity,web_csv
 2026-11-26,GDXJ,,Other/Cash,CASH,,0.0,14066693.0,0.22,USD,,,Cash,cash,web_csv
+2026-11-27,GDXJ,AGI,Alamos Gold Inc,CA0115321089,,16841195.0,469195693.0,6.72,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,EQX,Equinox Gold Corp,CA29446Y5020,,44677303.0,439624662.0,6.3,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,CDE,Coeur Mining Inc,US1921085049,,31894632.0,406337612.0,5.82,USD,Materials,United States,Stock,equity,web_csv
+2026-11-27,GDXJ,IAG,Iamgold Corp,CA4509131088,,23292087.0,403884789.0,5.79,USD,Materials,Burkina Faso,Stock,equity,web_csv
+2026-11-27,GDXJ,EDV LN,Endeavour Mining Plc,GB00BL6K5J42,,8308926.0,375742240.0,5.38,GBP,Materials,United Kingdom,Stock,equity,web_csv
+2026-11-27,GDXJ,PE&OLES* MM,Industrias Penoles Sab De Cv,MXP554091415,,4578048.0,168079396.0,2.41,MXN,Materials,Mexico,Stock,equity,web_csv
+2026-11-27,GDXJ,LUG CN,Lundin Gold Inc,CA5503711080,,2488846.0,163582924.0,2.34,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,GMIN CN,G Mining Ventures Corp,CA36270K1021,,4718923.0,155227948.0,2.22,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,HL,Hecla Mining Co,US4227041062,,11852883.0,143656942.0,2.06,USD,Materials,United States,Stock,equity,web_csv
+2026-11-27,GDXJ,GMD AU,Genesis Minerals Ltd,AU000000GMD9,,30791914.0,141149756.0,2.02,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,BTG,B2gold Corp,CA11777Q2099,,28496046.0,138205823.0,1.98,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,AG,First Majestic Silver Corp,CA32076V1031,,11112895.0,137021995.0,1.96,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,OGC,Oceanagold Corp,CA6752224007,,4960674.0,131408254.0,1.88,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,DPM CN,Dundee Precious Metals Inc,CA26139R1091,,3653522.0,119874181.0,1.72,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,HMY,Harmony Gold Mining Co Ltd,US4132163001,,7646634.0,111717323.0,1.6,USD,Materials,South Africa,Stock,equity,web_csv
+2026-11-27,GDXJ,EGO,Eldorado Gold Corp,CA2849025093,,3586183.0,109163411.0,1.56,USD,Materials,Turkey,Stock,equity,web_csv
+2026-11-27,GDXJ,DSV CN,Discovery Mining Ltd,CA25466C1077,,14560034.0,100938944.0,1.45,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,OR,Or Royalties Inc,CA68390D1069,,2877152.0,100498919.0,1.44,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,PRU AU,Perseus Mining Ltd,AU000000PRU3,,24066755.0,100052124.0,1.43,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,SSRM,Ssr Mining Inc,CA7847301032,,3947628.0,99006510.0,1.42,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,BVN,Cia De Minas Buenaventura Saa,US2044481040,,4290098.0,93481235.0,1.34,USD,Materials,Peru,Stock,equity,web_csv
+2026-11-27,GDXJ,RMS AU,Ramelius Resources Ltd,AU000000RMS4,,38885314.0,92013165.0,1.32,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,ARTG CN,Artemis Gold Inc,CA04302L1004,,3371954.0,87708897.0,1.26,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,KNT CN,K92 Mining Inc,CA4991131083,,4748756.0,82836245.0,1.19,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,1818 HK,Zhaojin Mining Industry Co Ltd,CNE1000004R6,,40249200.0,82725263.0,1.19,HKD,Materials,China,Stock,equity,web_csv
+2026-11-27,GDXJ,TXR CN,Torex Resources Inc,CA89105F1036,,1659514.0,82128564.0,1.18,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,MAU CN,Montage Gold Corp,CA61178L1013,,7523148.0,77757408.0,1.11,CAD,Materials,Côte D'Ivoire,Stock,equity,web_csv
+2026-11-27,GDXJ,CGAU,Centerra Gold Inc,CA1520061021,,3735795.0,72810645.0,1.04,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,CMM AU,Capricorn Metals Ltd,AU000000CMM9,,8290027.0,71002432.0,1.02,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,AYA,Aya Gold & Silver Inc,CA05466C1095,,2929220.0,66903385.0,0.96,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,SKE,Skeena Resources Ltd,CA83056P7157,,2244302.0,65398960.0,0.94,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,ARIS,Aris Mining Corp,CA04040Y1097,,4653790.0,64408454.0,0.92,USD,Materials,Colombia,Stock,equity,web_csv
+2026-11-27,GDXJ,AUGO,Aura Minerals Inc,VGG069731120,,945072.0,64349952.0,0.92,USD,Materials,United States,Stock,equity,web_csv
+2026-11-27,GDXJ,GGP AU,Greatland Resources Ltd,AU0000397705,,10085359.0,64200200.0,0.92,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,WDO CN,Wesdome Gold Mines Ltd/Canada,CA95083R1001,,3250633.0,60558051.0,0.87,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,PAF LN,Pan African Resources Plc,GB0004300496,,42389992.0,57278860.0,0.82,GBP,Materials,United Kingdom,Stock,equity,web_csv
+2026-11-27,GDXJ,WGX AU,Westgold Resources Ltd,AU000000WGX6,,15269684.0,55699923.0,0.8,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,TFPM,Triple Flag Precious Metals Corp,CA89679M1041,,1817388.0,55412160.0,0.79,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,FSM,Fortuna Silver Mines Inc,CA3499421020,,5947232.0,50373055.0,0.72,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,RRL AU,Regis Resources Ltd,AU000000RRL8,,11899259.0,49475695.0,0.71,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,3939 HK,Wanguo Gold Group Ltd,KYG9430L1150,,34531000.0,49206874.0,0.7,HKD,Materials,China,Stock,equity,web_csv
+2026-11-27,GDXJ,EMR AU,Emerald Resources Nl,AU000000EMR4,,11205377.0,48249648.0,0.69,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,AAUC,Allied Gold Corp,CA01921D2041,,2287952.0,46994534.0,0.67,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,HOC LN,Hochschild Mining Plc,GB00B1FW5029,,7816525.0,42883060.0,0.61,GBP,Materials,Peru,Stock,equity,web_csv
+2026-11-27,GDXJ,EXK,Endeavour Silver Corp,CA29258Y1034,,6241288.0,42877649.0,0.61,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,SA,Seabridge Gold Inc,CA8119271028,,1956181.0,42097015.0,0.6,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,PDI AU,Pdi Gold Ltd,AU000000PDI8,,14527357.0,39797456.0,0.57,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,SVM,Silvercorp Metals Inc,CA82835P1036,,4987204.0,37753134.0,0.54,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,BRMS IJ,Bumi Resources Minerals Tbk Pt,ID1000117609,,2084736700.0,37079360.0,0.53,IDR,Materials,Indonesia,Stock,equity,web_csv
+2026-11-27,GDXJ,WAF AU,West African Resources Ltd,AU000000WAF6,,15696116.0,35050438.0,0.5,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,PPTA,Perpetua Resources Corp,CA7142661031,,2084603.0,34875408.0,0.5,USD,Materials,United States,Stock,equity,web_csv
+2026-11-27,GDXJ,NG,Novagold Resources Inc,CA66987E2069,,6344115.0,33941015.0,0.49,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,OBM AU,Ora Banda Mining Ltd,AU0000050130,,34155431.0,30709105.0,0.44,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,SXGC CN,Southern Cross Gold Consolidated Ltd,CA8426851090,,6006552.0,30598581.0,0.44,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,ALK AU,Alkane Resources Ltd,AU000000ALK9,,27118943.0,30297321.0,0.43,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,EMAS IJ,Merdeka Gold Resources Tbk Pt,ID1000211600,,111911800.0,29098259.0,0.42,IDR,Materials,Indonesia,Stock,equity,web_csv
+2026-11-27,GDXJ,SGD CN,Snowline Gold Corp,CA83342V1040,,3181707.0,27839797.0,0.4,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,VZLA,Vizsla Silver Corp,CA92859G6085,,8149455.0,25263311.0,0.36,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,RSG AU,Resolute Mining Ltd,AU000000RSG6,,32475288.0,24422896.0,0.35,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,BGL AU,Bellevue Gold Ltd,AU0000019374,,24854483.0,23540369.0,0.34,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,ABRA CN,Abrasilver Resource Corp,CA00379L3048,,3285003.0,23280729.0,0.33,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,GGD CN,Gogold Resources Inc,CA38045Y1025,,9880071.0,22531124.0,0.32,CAD,Materials,United States,Stock,equity,web_csv
+2026-11-27,GDXJ,IAUX,I-80 Gold Corp,CA44955L1067,,18036797.0,21103052.0,0.3,USD,Materials,United States,Stock,equity,web_csv
+2026-11-27,GDXJ,RIO CN,Rio2 Ltd,CA7672171021,,11972450.0,20666054.0,0.3,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,BNZ AU,Benz Mining Corp,AU0000118796,,7557506.0,20253146.0,0.29,AUD,,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,DRD,Drdgold Ltd,US26152H3012,,894168.0,19591221.0,0.28,USD,Materials,South Africa,Stock,equity,web_csv
+2026-11-27,GDXJ,MI6 AU,Minerals 260 Ltd,AU0000173486,,38416244.0,18299253.0,0.26,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,HYMC,Hycroft Mining Holding Corp,US44862P2083,,1118920.0,17645368.0,0.25,USD,Materials,United States,Stock,equity,web_csv
+2026-11-27,GDXJ,340 HK,Tongguan Gold Group Ltd,BMG8919D1074,,58478000.0,17170738.0,0.25,HKD,Materials,China,Stock,equity,web_csv
+2026-11-27,GDXJ,ASM,Avino Silver & Gold Mines Ltd,CA0539061030,,4162468.0,17107743.0,0.25,USD,Materials,Mexico,Stock,equity,web_csv
+2026-11-27,GDXJ,TRALT TI,Koza Altin Isletmeleri As,TREKOAL00014,,23544148.0,16646210.0,0.24,TRY,Materials,Turkey,Stock,equity,web_csv
+2026-11-27,GDXJ,6693 HK,Chifeng Jilong Gold Mining Co Ltd,CNE100006T51,,4057200.0,16211210.0,0.23,HKD,Materials,China,Stock,equity,web_csv
+2026-11-27,GDXJ,KCN AU,Kingsgate Consolidated Ltd,AU000000KCN1,,6202176.0,16140827.0,0.23,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,HMMC CN,Hemlo Mining Corp,CA42366G1046,,5374496.0,15725817.0,0.23,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,CYL AU,Catalyst Metals Ltd,AU000000CYL6,,5750704.0,15697597.0,0.22,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,OMG CN,Omai Gold Mines Corp,CA6820431048,,15580612.0,15524309.0,0.22,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,ORE CN,Orezone Gold Corp,CA68616T1093,,9332335.0,15388547.0,0.22,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,USAS,Americas Gold & Silver Corp,CA03062D8035,,6708626.0,14960236.0,0.21,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,LUNR CN,Lunr Royalties Corp,CA5504281067,,1422016.0,14757476.0,0.21,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,NCX CN,Northisle Copper & Gold Inc,CA66644R1038,,7594811.0,14122197.0,0.2,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,FF CN,First Mining Gold Corp,CA3208901064,,34525050.0,14050822.0,0.2,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,ELE,Elemental Royalty Corp,CA28620K1066,,1071600.0,13995096.0,0.2,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,PNR AU,Pantoro Gold Ltd,AU000000PNR8,,6494436.0,13300586.0,0.19,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,LGD CN,Liberty Gold Corp,CA53056H1047,,10071252.0,13144251.0,0.19,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,MSA CN,Mineros Sa,COC07PA00027,,2420696.0,12892034.0,0.18,CAD,Materials,Colombia,Stock,equity,web_csv
+2026-11-27,GDXJ,SBM AU,St Barbara Ltd,AU000000SBM8,,24637493.0,12283195.0,0.18,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,HSLV CN,Highlander Silver Corp,CA43087N2041,,3491280.0,12150825.0,0.17,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,GROY,Gold Royalty Corp,CA38071H1064,,4354956.0,12019679.0,0.17,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,MTA,Metalla Royalty & Streaming Ltd,CA59124U6051,,1626756.0,11143279.0,0.16,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,DC,Dakota Gold Corp,US46655E1001,,2696192.0,10838692.0,0.16,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,MUX,Mcewen Mining Inc,US58039P3055,,1052555.0,10451871.0,0.15,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,OGG,Osisko Gold Group Inc,CA68827X1050,,4871655.0,10376625.0,0.15,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,CNL CN,Collective Mining Ltd,CA19425C1005,,1000009.0,10328830.0,0.15,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,BYN CN,Banyan Gold Corp,CA06683K1066,,9821685.0,10268611.0,0.15,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,BTR AU,Brightstar Resources Ltd,AU0000126633,,25426136.0,10106476.0,0.14,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,NFGC,New Found Gold Corp,CA64440N1033,,6994080.0,9931594.0,0.14,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,TCG AU,Turaco Gold Ltd,AU0000169039,,22506560.0,9748641.0,0.14,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,TLG CN,Troilus Gold Corp,CA89688V1031,,10053267.0,9523145.0,0.14,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,FRS AU,Forrestania Resources Ltd,AU0000171621,,53129841.0,9424376.0,0.14,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,APX PM,Apex Mining Co Inc,PHY017801408,,36629200.0,9236409.0,0.13,PHP,Materials,Philippines,Stock,equity,web_csv
+2026-11-27,GDXJ,TRMET TI,Koza Anadolu Metal Madencilik Isletmele,TREKOZA00014,,4564943.0,9226971.0,0.13,TRY,Materials,Turkey,Stock,equity,web_csv
+2026-11-27,GDXJ,SMI AU,Santana Minerals Ltd,AU000000SMI3,,24157020.0,9099876.0,0.13,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,VMET CN,Versamet Royalties Corp,CA92528V2003,,1146803.0,8706739.0,0.12,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,AMI AU,Aurelia Metals Ltd,AU000000AMI1,,32043223.0,8632044.0,0.12,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,GAU,Galiano Gold Inc,CA36352H1001,,4101765.0,8285565.0,0.12,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,MKO CN,Mako Mining Corp,CA56089A4000,,1159223.0,8280455.0,0.12,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,NEWP,New Pacific Metals Corp,CA64782A1075,,1679824.0,7928769.0,0.11,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,TALA CN,Talamore Mining Corp,CA8740851032,,2077923.0,7800504.0,0.11,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,HSTR CN,Heliostar Metals Ltd,CA42328Y1025,,4930375.0,7749388.0,0.11,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,TAU CN,Thesis Gold Inc,CA8839221063,,5412389.0,7405648.0,0.11,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,SSMR,Sunshine Silver Mining & Refining Co,US8678661054,,598770.0,7328945.0,0.11,USD,,United States,Stock,equity,web_csv
+2026-11-27,GDXJ,VGZ,Vista Gold Corp,CA9279263037,,3004824.0,7241626.0,0.1,USD,Materials,United States,Stock,equity,web_csv
+2026-11-27,GDXJ,GSKR CN,Goldsky Resources Corp,CA3814951008,,4475670.0,7223128.0,0.1,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,MNO CN,Meridian Mining Uk Societas,GB00BVPND783,,6565530.0,6772150.0,0.1,CAD,Materials,Netherlands,Stock,equity,web_csv
+2026-11-27,GDXJ,ITRG,Integra Resources Corp,CA45826T5098,,4176025.0,6598120.0,0.09,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,CTGO,Contango Ore Inc,US21077F1003,,614624.0,6441260.0,0.09,USD,Materials,United States,Stock,equity,web_csv
+2026-11-27,GDXJ,TRX,Trx Gold Corporation,CA87283P1099,,8045924.0,6383636.0,0.09,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,BC8 AU,Black Cat Syndicate Ltd,AU000000BC88,,15540888.0,6249475.0,0.09,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,AUC AU,Ausgold Ltd,AU000000AUC7,,6871904.0,6088311.0,0.09,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,SLVR CN,Silver Tiger Metals Inc,CA82831T1093,,12456439.0,5943500.0,0.09,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,AUXX CN,Gold X2 Mining Inc,CA38076G5095,,2155685.0,5884022.0,0.08,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,VOXR,Vox Royalty Corp,CA92919F1036,,1344577.0,5835464.0,0.08,USD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,NMG AU,New Murchison Gold Ltd,AU0000365348,,170721602.0,5365202.0,0.08,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,FDR CN,Founders Metals Inc,CA3505901056,,968076.0,5019880.0,0.07,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,APM CN,Andean Precious Metals Corp,CA03349X1015,,1462806.0,4978149.0,0.07,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,CMCL,Caledonia Mining Corp Plc,JE00BF0XVB15,,274510.0,4919219.0,0.07,USD,Materials,Jersey,Stock,equity,web_csv
+2026-11-27,GDXJ,IDR,Idaho Strategic Resources Inc,US6458272050,,310271.0,4787482.0,0.07,USD,Materials,United States,Stock,equity,web_csv
+2026-11-27,GDXJ,CNMC SP,Cnmc Goldmine Holdings Ltd,SG2D72974892,,6654400.0,4737613.0,0.07,SGD,Materials,Singapore,Stock,equity,web_csv
+2026-11-27,GDXJ,MAI CN,Mining Americas Inc,CA60365B1085,,2101643.0,4659995.0,0.07,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,USL AU,Unico Silver Ltd,AU0000269821,,14795928.0,4654911.0,0.07,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,ARCI IJ,Archi Indonesia Tbk Pt,ID1000161003,,98945700.0,4616860.0,0.07,IDR,Materials,Indonesia,Stock,equity,web_csv
+2026-11-27,GDXJ,NEXG CN,Nexgold Mining Corp,CA65345V1085,,5958510.0,4557258.0,0.07,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,SIND,Sinda Ltd,KYG815691087,,428045.0,4314694.0,0.06,USD,Materials,Mexico,Stock,equity,web_csv
+2026-11-27,GDXJ,DTR AU,Dateline Resources Ltd,AU000000DTR1,,71813882.0,4297898.0,0.06,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,GLDG,Goldmining Inc,CA38149E1016,,5263926.0,3657902.0,0.05,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,LUCA CN,Luca Mining Corp,CA54929M1068,,5868775.0,3623845.0,0.05,CAD,Materials,Mexico,Stock,equity,web_csv
+2026-11-27,GDXJ,AZY AU,Antipa Minerals Ltd,AU000000AZY0,,11804816.0,3508754.0,0.05,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,BRC CN,Blackrock Silver Corp,CA09261Q1072,,7633503.0,3481582.0,0.05,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,ASL AU,Andean Silver Ltd,AU0000343253,,3656108.0,3434693.0,0.05,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,MEK AU,Meeka Metals Ltd,AU0000192726,,67654353.0,3345890.0,0.05,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,SVRS CN,Silver Storm Mining Ltd,CA82825J1093,,11144490.0,3206147.0,0.05,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,GSVR CN,Guanajuato Silver Co Ltd,CA40066W1068,,18595403.0,3196768.0,0.05,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,JAG CN,Jaguar Mining Inc,CA47009M8896,,1087382.0,3013829.0,0.04,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,8299 HK,Gt Gold Holdings Ltd,KYG4136P1303,,130968000.0,2868618.0,0.04,HKD,Materials,China,Stock,equity,web_csv
+2026-11-27,GDXJ,WRLG CN,West Red Lake Gold Mines Ltd,CA95556L1013,,9332660.0,2815875.0,0.04,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,USAU,Us Gold Corp,US90291C2017,,348295.0,2810741.0,0.04,USD,Materials,United States,Stock,equity,web_csv
+2026-11-27,GDXJ,ASE CN,Asante Gold Corp,CA04341X1078,,20828508.0,2338393.0,0.03,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,THM,International Tower Hill Mines Ltd,CA46050R1029,,1538805.0,2092775.0,0.03,USD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,PSAB IJ,J Resources Asia Pasific Tbk Pt,ID1000094709,,64843000.0,1423946.0,0.02,IDR,Materials,Indonesia,Stock,equity,web_csv
+2026-11-27,GDXJ,VGC CN,Valor Gold Corp,CA9199211066,,876086.0,1167992.0,0.02,CAD,,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,NIX CN,Archer Exploration Corp,CA66860Q1028,,179304.0,16985.0,0.0,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,FMR CN,Future Mineral Resources Inc,CA3611551043,,168999.0,15416.0,0.0,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,FFX AU,Firefinch Ltd,AU0000114522,,54133739.0,36.0,0.0,AUD,Materials,Australia,Stock,equity,web_csv
+2026-11-27,GDXJ,VGCX CN,Victoria Gold Corp/Vancouver,CA92625W5072,,1722275.0,1.0,0.0,CAD,Materials,Canada,Stock,equity,web_csv
+2026-11-27,GDXJ,-USD CASH-,,CASH,,20079234.0,20079234.0,0.29,USD,,United States,Cash Bal,cash,web_csv
+2026-11-27,GDXJ,-AUD CASH-,,CASH,,7142195.0,4743844.0,0.07,AUD,,Australia,Cash Bal,cash,web_csv
+2026-11-27,GDXJ,-HKD CASH-,,CASH,,2067030.0,264042.0,0.0,HKD,,China,Cash Bal,cash,web_csv
+2026-11-27,GDXJ,-TRY CASH-,,CASH,,0.0,0.0,0.0,TRY,,Turkey,Cash Bal,cash,web_csv
+2026-11-27,GDXJ,-GBP CASH-,,CASH,,115.0,150.0,0.0,GBP,,United Kingdom,Cash Bal,cash,web_csv
+2026-11-27,GDXJ,,Other/Cash,CASH,,0.0,-10270412.0,-0.15,USD,,,Cash,cash,web_csv
