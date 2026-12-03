@@ -3982,3 +3982,40 @@ as_of_date,etf_ticker,constituent_ticker,constituent_name,isin,sedol,shares_held
 2026-12-01,REMX,-AUD CASH-,,CASH,,2.0,1.0,0.0,AUD,,Australia,Cash Bal,cash,web_csv
 2026-12-01,REMX,-CNY CASH-,,CASH,,-115617.0,-17349.0,-0.0,CNY,,China,Cash Bal,cash,web_csv
 2026-12-01,REMX,,Other/Cash,CASH,,0.0,-7919508.0,-0.65,USD,,,Cash,cash,web_csv
+2026-12-02,REMX,LYC AU,Lynas Rare Earths Ltd,AU000000LYC6,,10332167.0,104955162.0,8.43,AUD,Materials,Australia,Stock,equity,web_csv
+2026-12-02,REMX,ALB,Albemarle Corp,US0126531013,,1223842.0,102447814.0,8.23,USD,Materials,United States,Stock,equity,web_csv
+2026-12-02,REMX,SQM,Sociedad Quimica Y Minera De Chile Sa,US8336351056,,2042074.0,98530071.0,7.91,USD,Materials,Chile,Stock,equity,web_csv
+2026-12-02,REMX,600111 C1,China Northern Rare Earth Group High-Te,CNE000000T18,,18260528.0,98112222.0,7.88,CNY,Materials,China,Stock,equity,web_csv
+2026-12-02,REMX,MP,Mp Materials Corp,US5533681012,,2305749.0,93843984.0,7.54,USD,Materials,United States,Stock,equity,web_csv
+2026-12-02,REMX,PLS AU,Pilbara Minerals Ltd,AU000000PLS0,,37221258.0,68783603.0,5.52,AUD,Materials,Australia,Stock,equity,web_csv
+2026-12-02,REMX,601958 C1,Jinduicheng Molybdenum Co Ltd,CNE1000009Y1,,27081970.0,65559269.0,5.27,CNY,Materials,China,Stock,equity,web_csv
+2026-12-02,REMX,600549 C1,Xiamen Tungsten Co Ltd,CNE000001D15,,11445509.0,62297352.0,5.0,CNY,Materials,China,Stock,equity,web_csv
+2026-12-02,REMX,ILU AU,Iluka Resources Ltd,AU000000ILU1,,14145210.0,57641658.0,4.63,AUD,Materials,Australia,Stock,equity,web_csv
+2026-12-02,REMX,600392 C1,Shenghe Resources Holding Co Ltd,CNE000001DZ5,,20058452.0,49312406.0,3.96,CNY,Materials,China,Stock,equity,web_csv
+2026-12-02,REMX,ALM,Almonty Industries Inc,CA0203987072,,5254191.0,44292830.0,3.56,USD,Materials,Canada,Stock,equity,web_csv
+2026-12-02,REMX,1772 HK,Ganfeng Lithium Group Co Ltd,CNE1000031W9,,14008640.0,36334367.0,2.92,HKD,Materials,China,Stock,equity,web_csv
+2026-12-02,REMX,7610 TT,Lianyou Metals Co Ltd,TW0007610B14,,1266868.0,32882570.0,2.64,TWD,Materials,Taiwan Region,Stock,equity,web_csv
+2026-12-02,REMX,LTR AU,Liontown Resources Ltd,AU000000LTR4,,82791529.0,32042057.0,2.57,AUD,Materials,Australia,Stock,equity,web_csv
+2026-12-02,REMX,EQR AU,Eq Resources Ltd,AU0000122749,,153723663.0,31023494.0,2.49,AUD,Materials,Australia,Stock,equity,web_csv
+2026-12-02,REMX,603663 C1,Sanxiang Advanced Materials Co Ltd,CNE1000030V3,,6787963.0,30027536.0,2.41,CNY,Materials,China,Stock,equity,web_csv
+2026-12-02,REMX,603067 C1,Hubei Zhenhua Chemical Co Ltd,CNE100002FN3,,8643969.0,29402142.0,2.36,CNY,Materials,China,Stock,equity,web_csv
+2026-12-02,REMX,AMG NA,Amg Critical Materials Nv,NL0000888691,,1271010.0,29255408.0,2.35,EUR,Materials,Netherlands,Stock,equity,web_csv
+2026-12-02,REMX,LAR,Lithium Argentina Ag,CH1403212751,,5260105.0,19830596.0,1.59,USD,Materials,Canada,Stock,equity,web_csv
+2026-12-02,REMX,600456 C1,Baoji Titanium Industry Co Ltd,CNE000001B41,,5467973.0,19144042.0,1.54,CNY,Materials,China,Stock,equity,web_csv
+2026-12-02,REMX,ERA FP,Eramet Sa,FR0000131757,,892854.0,16532362.0,1.33,EUR,Materials,France,Stock,equity,web_csv
+2026-12-02,REMX,CXO AU,Core Lithium Ltd,AU000000CXO2,,111120952.0,16448044.0,1.32,AUD,Materials,Australia,Stock,equity,web_csv
+2026-12-02,REMX,LAC,Lithium Americas Corp,CA53681J1030,,11629549.0,15583596.0,1.25,USD,Materials,Canada,Stock,equity,web_csv
+2026-12-02,REMX,IPX,Iperionx Ltd,US44916E1001,,981055.0,13891739.0,1.12,USD,Materials,United States,Stock,equity,web_csv
+2026-12-02,REMX,ELVR,Elevra Lithium Ltd,US8057001013,,562462.0,12542903.0,1.01,USD,Materials,Australia,Stock,equity,web_csv
+2026-12-02,REMX,UAMY,United States Antimony Corp,US9115491030,,4338950.0,11498218.0,0.92,USD,Materials,United States,Stock,equity,web_csv
+2026-12-02,REMX,SGML,Sigma Lithium Corp,CA8265991023,,2232840.0,10583662.0,0.85,USD,Materials,Brazil,Stock,equity,web_csv
+2026-12-02,REMX,SLI,Standard Lithium Ltd,CA8536061010,,8177439.0,9731152.0,0.78,USD,Materials,Canada,Stock,equity,web_csv
+2026-12-02,REMX,VUL AU,Vulcan Energy Resources Ltd,AU0000066086,,13146134.0,9010664.0,0.72,AUD,Materials,Germany,Stock,equity,web_csv
+2026-12-02,REMX,TROX,Tronox Holdings Plc,GB00BJT16S69,,3898723.0,8850101.0,0.71,USD,Materials,United States,Stock,equity,web_csv
+2026-12-02,REMX,3858 HK,Jiaxin International Resources Investme,HK0001188587,,2089600.0,8796346.0,0.71,HKD,Materials,Kazakhstan,Stock,equity,web_csv
+2026-12-02,REMX,AVZ AU,Avz Minerals Ltd,AU000000AVZ6,,52906510.0,1300003.0,0.1,AUD,Materials,Australia,Stock,equity,web_csv
+2026-12-02,REMX,-USD CASH-,,CASH,,12433997.0,12433997.0,1.0,USD,,United States,Cash Bal,cash,web_csv
+2026-12-02,REMX,-HKD CASH-,,CASH,,0.0,0.0,0.0,HKD,,China,Cash Bal,cash,web_csv
+2026-12-02,REMX,-AUD CASH-,,CASH,,2.0,1.0,0.0,AUD,,Australia,Cash Bal,cash,web_csv
+2026-12-02,REMX,-CNY CASH-,,CASH,,-115617.0,-17353.0,-0.0,CNY,,China,Cash Bal,cash,web_csv
+2026-12-02,REMX,,Other/Cash,CASH,,0.0,-7905975.0,-0.64,USD,,,Cash,cash,web_csv
