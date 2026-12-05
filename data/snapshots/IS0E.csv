@@ -11574,3 +11574,117 @@ as_of_date,etf_ticker,constituent_ticker,constituent_name,isin,sedol,shares_held
 2026-12-02,IS0E,AUD,AUD/USD,,,-1305807.0,-475.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
 2026-12-02,IS0E,HKD,HKD CASH,CASH,,-568273.0,-72513.0,0.0,,Cash and/or Derivatives,Hong Kong,Cash,cash,web_csv
 2026-12-02,IS0E,CAD,CAD CASH,CASH,,-10051005.0,-7064988.0,0.0,,Cash and/or Derivatives,Canada,Cash,cash,web_csv
+2026-12-03,IS0E,AEM,AGNICO EAGLE MINES,CA0084741085,,2454595.0,439615598.0,11.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,NEM,NEWMONT,US6516391066,,3872075.0,429180793.0,10.0,,Materials,United States,Equity,equity,web_csv
+2026-12-03,IS0E,WPM,WHEATON PRECIOUS METALS,CA9628791027,,2422328.0,331593563.0,8.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,ABX,BARRICK MINING,CA06849F1080,,8778632.0,325663396.0,8.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,FNV,FRANCO NEVADA,CA3518581051,,1028733.0,270243922.0,7.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,AU,ANGLOGOLD ASHANTI PLC,GB00BRXH2664,,2292980.0,185754310.0,5.0,,Materials,South Africa,Equity,equity,web_csv
+2026-12-03,IS0E,GFI,GOLD FIELDS ADR REPRESENTING,US38059T1060,,4773830.0,173671935.0,4.0,,Materials,South Africa,Equity,equity,web_csv
+2026-12-03,IS0E,NST,NORTHERN STAR RESOURCES LTD,AU000000NST8,,7594416.0,127777792.0,3.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,K,KINROSS GOLD,CA4969024047,,6328776.0,126908322.0,3.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,RGLD,ROYAL GOLD,US7802871084,,452360.0,117233618.0,3.0,,Materials,United States,Equity,equity,web_csv
+2026-12-03,IS0E,2899,ZIJIN MINING GROUP LTD H,CNE100000502,,31921000.0,103186564.0,3.0,,Materials,China,Equity,equity,web_csv
+2026-12-03,IS0E,EVN,EVOLUTION MINING,AU000000EVN4,,10834052.0,89600346.0,2.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,PAAS,PAN AMERICAN SILVER,CA6979001089,,2224604.0,79188883.0,2.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,USD,USD CASH,CASH,,74944979.0,74944979.0,2.0,,Cash and/or Derivatives,United States,Cash,cash,web_csv
+2026-12-03,IS0E,CDE,COEUR MINING,US1921085049,,5480586.0,71905288.0,2.0,,Materials,United States,Equity,equity,web_csv
+2026-12-03,IS0E,AGI,ALAMOS GOLD CLASS A,CA0115321089,,2233606.0,65273759.0,2.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,EQX,EQUINOX GOLD,CA29446Y5020,,6223814.0,61747217.0,2.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,IMG,IAMGOLD CORP,CA4509131088,,3068587.0,55358278.0,1.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,EDV,ENDEAVOUR MINING,GB00BL6K5J42,,1146522.0,53385844.0,1.0,,Materials,United Kingdom,Equity,equity,web_csv
+2026-12-03,IS0E,GMD,GENESIS MINERALS,AU000000GMD9,,10438200.0,50455069.0,1.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,ELD,ELDORADO GOLD,CA2849025093,,1394986.0,43622349.0,1.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,HMY,HARMONY GOLD MINING ADR REPRESENTI,US4132163001,,2927343.0,42329380.0,1.0,,Materials,South Africa,Equity,equity,web_csv
+2026-12-03,IS0E,GMIN,G MINING VENTURES CORP,CA36270K1021,,1234707.0,41822047.0,1.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,DPM,DPM METALS,CA26139R1091,,1166556.0,40028922.0,1.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,LUG,LUNDIN GOLD,CA5503711080,,543623.0,38248952.0,1.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,OR,OR ROYALTIES INC,CA68390D1069,,991983.0,35248868.0,1.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,OGC,OCEANAGOLD CORPORATION CORP,CA6752224007,,1271752.0,34053082.0,1.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,BTO,B2GOLD,CA11777Q2099,,6613784.0,33109495.0,1.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,2259,ZIJIN GOLD INTERNATIONAL LTD,HK0001200002,,2138900.0,31676080.0,1.0,,Materials,China,Equity,equity,web_csv
+2026-12-03,IS0E,PRU,PERSEUS MINING LTD,AU000000PRU3,,7064861.0,30921561.0,1.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,SSRM,SSR MINING,CA7847301032,,1085623.0,27151041.0,1.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,RMS,RAMELIUS RESOURCES,AU000000RMS4,,10056660.0,24638362.0,1.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,TXR,TOREX RESOURCES,CA89105F1036,,500639.0,24139487.0,1.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,2099,CHINA GOLD INTERNATIONAL RESOURCES,CA16890P1036,,1271000.0,24080329.0,1.0,,Materials,China,Equity,equity,web_csv
+2026-12-03,IS0E,KNT,K92 MINING,CA4991131083,,1309538.0,23404118.0,1.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,CMM,CAPRICORN METALS LTD DEF,AU000000CMM9,,2286239.0,21345045.0,1.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,CG,CENTERRA GOLD,CA1520061021,,1044238.0,20946993.0,1.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,SKE,SKEENA RESOURCES,CA83056P7157,,662574.0,20598444.0,1.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,WGX,WESTGOLD RESOURCES,AU000000WGX6,,5079744.0,19777686.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,1818,ZHAOJIN MINING INDUSTRY LTD H,CNE1000004R6,,8844500.0,18156925.0,0.0,,Materials,China,Equity,equity,web_csv
+2026-12-03,IS0E,MAU,MONTAGE GOLD,CA61178L1013,,1682624.0,18026640.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,RRL,REGIS RESOURCES,AU000000RRL8,,4063207.0,17622462.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,ARIS,ARIS MINING,CA04040Y1097,,1103770.0,16135744.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,WAF,WEST AFRICAN RESOURCES LTD,AU000000WAF6,,6143515.0,15336088.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,WDO,WESDOME GOLD MINES LTD,CA95083R1001,,784745.0,14927349.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,PAF,PAN AFRICAN RESOURCES PLC,GB0004300496,,11150951.0,14311972.0,0.0,,Materials,United Kingdom,Equity,equity,web_csv
+2026-12-03,IS0E,EMR,EMERALD RESOURCES,AU000000EMR4,,3098871.0,14301863.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,FVI,FORTUNA MINING CORP,CA3499421020,,1576190.0,13537828.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,AUGO,AURA MINERALS INC,VGG069731120,,182676.0,13050373.0,0.0,,Materials,Brazil,Equity,equity,web_csv
+2026-12-03,IS0E,PDI,PDI GOLD LIMITED LTD,AU000000PDI8,,4362917.0,12653405.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,AAUC,ALLIED GOLD,CA01921D2041,,563281.0,12239143.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,TFPM,TRIPLE FLAG PRECIOUS METALS,CA89679M1041,,373631.0,11576339.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,SEA,SEABRIDGE GOLD,CA8119271028,,483458.0,11158939.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,1787,SHANDONG GOLD MINING LTD H,CNE1000036N7,,5295760.0,11061004.0,0.0,,Materials,China,Equity,equity,web_csv
+2026-12-03,IS0E,5857,ARE HOLDINGS,JP3116700000,,460400.0,10213285.0,0.0,,Materials,Japan,Equity,equity,web_csv
+2026-12-03,IS0E,HOC,HOCHSCHILD MINING PLC,GB00B1FW5029,,1699280.0,9451667.0,0.0,,Materials,United Kingdom,Equity,equity,web_csv
+2026-12-03,IS0E,RSG,RESOLUTE MINING,AU000000RSG6,,11347174.0,9128939.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,NG,NOVAGOLD INC,US66986U1025,,1593565.0,8684929.0,0.0,,Materials,United States,Equity,equity,web_csv
+2026-12-03,IS0E,BGL,BELLEVUE GOLD,AU0000019374,,7903325.0,8163770.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,PPTA,PERPETUA RESOURCES,CA7142661031,,446141.0,7751358.0,0.0,,Materials,United States,Equity,equity,web_csv
+2026-12-03,IS0E,OBM,ORA BANDA MINING LTD,AU0000050130,,8133603.0,7647644.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,ALK,ALKANE RESOURCES LTD,AU000000ALK9,,6253303.0,7246092.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,3330,LINGBAO GOLD GROUP LTD H,CNE1000001H3,,3759500.0,7074741.0,0.0,,Materials,China,Equity,equity,web_csv
+2026-12-03,IS0E,SXGC,SOUTHERN CROSS GOLD CONSOLIDATED L,CA8426851090,,1136936.0,6696065.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,DRD,DRDGOLD ADR REPRESENTING  LTD,US26152H3012,,231228.0,5114763.0,0.0,,Materials,South Africa,Equity,equity,web_csv
+2026-12-03,IS0E,IAUX,I  GOLD CORP,CA44955L1067,,4063950.0,5039298.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,ORE,OREZONE GOLD,CA68616T1093,,2558469.0,4663993.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,6693,CHIFENG JILONG GOLD MINING CLASS H,CNE100006T51,,1071800.0,4318508.0,0.0,,Materials,China,Equity,equity,web_csv
+2026-12-03,IS0E,PNR,PANTORO GOLD LTD,AU000000PNR8,,1980769.0,4236358.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,CYL,CATALYST METALS LTD,AU000000CYL6,,1419438.0,4220065.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,KCN,KINGSGATE CONSOLIDATED,AU000000KCN1,,1436527.0,3976000.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,340,TONGGUAN GOLD GROUP LTD,BMG8919D1074,,12680000.0,3779977.0,0.0,,Materials,China,Equity,equity,web_csv
+2026-12-03,IS0E,SBM,ST BARBARA,AU000000SBM8,,6507756.0,3425743.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,MUX,MCEWEN INC,US58039P3055,,283529.0,2866478.0,0.0,,Materials,United States,Equity,equity,web_csv
+2026-12-03,IS0E,GROY,GOLD ROYALTY,CA38071H1064,,993265.0,2771209.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,DC,DAKOTA GOLD CORP,US46655E1001,,664402.0,2724048.0,0.0,,Materials,United States,Equity,equity,web_csv
+2026-12-03,IS0E,OGG,OSISKO GOLD GROUP INC,CA68827X1050,,1147186.0,2466450.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,CTGO,CONTANGO SILVER AND GOLD INC,US21077F1003,,160663.0,1786573.0,0.0,,Materials,United States,Equity,equity,web_csv
+2026-12-03,IS0E,ITRG,INTEGRA RESOURCES CORP,CA45826T5098,,1087746.0,1729516.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,BC8,BLACK CAT SYNDICATE,AU000000BC88,,3506531.0,1462765.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,BZFUT,CASH COLLATERAL CAD BZFUT,CASH,,808000.0,566521.0,0.0,,Cash and/or Derivatives,Canada,Cash Collateral and Margins,cash,web_csv
+2026-12-03,IS0E,VGC,VALOR GOLD CORP,CA9199211066,,238187.0,297264.0,0.0,,Materials,Canada,Equity,equity,web_csv
+2026-12-03,IS0E,ZAR,ZAR CASH,CASH,,2177482.0,125035.0,0.0,,Cash and/or Derivatives,South Africa,Cash,cash,web_csv
+2026-12-03,IS0E,EUR,EUR CASH,CASH,,8693.0,9411.0,0.0,,Cash and/or Derivatives,European Union,Cash,cash,web_csv
+2026-12-03,IS0E,HKD,HKD/USD,,,4474725.0,239.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,RUB,RUB CASH,CASH,,0.0,0.0,0.0,,Cash and/or Derivatives,Russian Federation,Cash,cash,web_csv
+2026-12-03,IS0E,PLZL,PUBLIC JOINT STOCK POLYUS GDR,US73181M1172,,1.0,0.0,0.0,,Materials,Russian Federation,Equity,equity,web_csv
+2026-12-03,IS0E,PLZL,POLYUS,RU000A0JNAA8,,2397610.0,29.0,0.0,,Materials,Russian Federation,Equity,equity,web_csv
+2026-12-03,IS0E,FFX,FIREFINCH LTD,AU0000114522,,8758575.0,58.0,0.0,,Materials,Australia,Equity,equity,web_csv
+2026-12-03,IS0E,CAD,CAD/USD,,,11461615.0,-79.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,CAD,CAD/USD,,,11460018.0,-79.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,AUD,AUD/USD,,,10394003.0,-53.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,HKD,HKD/USD,,,23363920.0,-30.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,AUD,AUD/USD,,,2598501.0,-13.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,AUD,AUD/USD,,,2598501.0,-13.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,HKD,HKD/USD,,,5840980.0,-7.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,HKD,HKD/USD,,,5840980.0,-7.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,GBP,GBP/USD,,,851733.0,-6.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,GBP,GBP/USD,,,212933.0,-2.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,GBP,GBP/USD,,,212933.0,-2.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,AUD,AUD/USD,,,377533.0,-2.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,JPY,JPY/USD,,,22048000.0,-1.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,JPY,JPY/USD,,,5512000.0,0.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,JPY,JPY/USD,,,5512000.0,0.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,JPY,JPY/USD,,,4170000.0,13.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,PTZ6,S&P/TSE 60 INDEX DEC 26,,,34.0,0.0,0.0,,Cash and/or Derivatives,,Futures,derivative,web_csv
+2026-12-03,IS0E,CAD,CAD/USD,,,45846461.0,-316.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,GBP,GBP/USD,,,160098.0,-769.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,AUD,AUD/USD,,,1955507.0,-3751.0,0.0,,Cash and/or Derivatives,United States,FX,fx,web_csv
+2026-12-03,IS0E,JPY,JPY CASH,CASH,,-19836102.0,-123432.0,0.0,,Cash and/or Derivatives,Japan,Cash,cash,web_csv
+2026-12-03,IS0E,GBP,GBP CASH,CASH,,-1105308.0,-1434415.0,0.0,,Cash and/or Derivatives,United Kingdom,Cash,cash,web_csv
+2026-12-03,IS0E,HKD,HKD CASH,CASH,,-39063546.0,-4987175.0,0.0,,Cash and/or Derivatives,Hong Kong,Cash,cash,web_csv
+2026-12-03,IS0E,AUD,AUD CASH,CASH,,-16897904.0,-11188946.0,0.0,,Cash and/or Derivatives,Australia,Cash,cash,web_csv
+2026-12-03,IS0E,CAD,CAD CASH,CASH,,-69936494.0,-49035228.0,-1.0,,Cash and/or Derivatives,Canada,Cash,cash,web_csv
