@@ -8053,3 +8053,81 @@ as_of_date,etf_ticker,constituent_ticker,constituent_name,isin,sedol,shares_held
 2026-12-18,SILJ,WRN,Western Copper & Gold Corp,,,6980481.0,8446382.01,0.33,USD,,,,equity,web_csv
 2026-12-18,SILJ,WVM CN,West Vault Mining Inc,,,17078.0,16903.64,0.0,USD,,,,equity,web_csv
 2026-12-18,SILJ,Cash&Other,Cash & Other,CASH,,-819664.69,-819664.69,-0.03,USD,,,,cash,web_csv
+2026-12-21,SILJ,AAG CN,Aftermath Silver Ltd,,,4268872.0,1138957.53,0.04,USD,,,,equity,web_csv
+2026-12-21,SILJ,ABRA CN,AbraSilver Resource Corp,CA00379L3048,,5052500.0,31582501.73,1.23,USD,,,,equity,web_csv
+2026-12-21,SILJ,AG,First Majestic Silver Corp,CA32076V1031,,19075712.0,217081602.56,8.46,USD,,,,equity,web_csv
+2026-12-21,SILJ,AGMR CN,Silver Mountain Resources Inc,,,1131328.0,1434740.29,0.06,USD,,,,equity,web_csv
+2026-12-21,SILJ,AGPXX,Invesco Government & Agency Portfolio 12/31/2031,,,10965034.41,10965034.41,0.43,USD,,,,equity,web_csv
+2026-12-21,SILJ,APM CN,Andean Precious Metals Corp,CA03349X1015,,1454406.0,4283593.56,0.17,USD,,,,equity,web_csv
+2026-12-21,SILJ,ARD AU,Argent Minerals Ltd,,,31515965.0,224178.02,0.01,USD,,,,equity,web_csv
+2026-12-21,SILJ,ASM,Avino Silver & Gold Mines Ltd,CA0539061030,,7646564.0,30586256.0,1.19,USD,,,,equity,web_csv
+2026-12-21,SILJ,AYA CN,Aya Gold & Silver Inc,CA05466C1095,,5240089.0,114570206.48,4.46,USD,,,,equity,web_csv
+2026-12-21,SILJ,BMC AU,BMC Minerals Ltd,,,1225061.0,1901247.65,0.07,USD,,,,equity,web_csv
+2026-12-21,SILJ,BMM,Blue Moon Metals Inc,,,2442481.0,5446732.63,0.21,USD,,,,equity,web_csv
+2026-12-21,SILJ,BNKR CN,Bunker Hill Silver Corp,,,385047.0,258832.7,0.01,USD,,,,equity,web_csv
+2026-12-21,SILJ,BOL SS,Boliden AB,SE0020050417,,471943.0,19742114.13,0.77,USD,,,,equity,web_csv
+2026-12-21,SILJ,BVN,Cia de Minas Buenaventura SAA,US2044481040,,3688670.0,76392355.7,2.98,USD,,,,equity,web_csv
+2026-12-21,SILJ,CAD,CANADIAN DOLLAR,,,8716760.94,6040721.37,0.24,USD,,,,fx,web_csv
+2026-12-21,SILJ,CAMB CN,Cambria Gold Mines Inc,,,5794460.0,2128249.34,0.08,USD,,,,equity,web_csv
+2026-12-21,SILJ,CDE,COEUR MINING INC.,US1921085049,,20797460.0,262047996.0,10.21,USD,,,,equity,web_csv
+2026-12-21,SILJ,CKG CN,Chesapeake Gold Corp,,,950356.0,1350124.6,0.05,USD,,,,equity,web_csv
+2026-12-21,SILJ,CUU CN,Copper Fox Metals Inc,,,3059067.0,1006969.39,0.04,USD,,,,equity,web_csv
+2026-12-21,SILJ,DEF CN,Defiance Silver Corp,,,5979955.0,321168.75,0.01,USD,,,,equity,web_csv
+2026-12-21,SILJ,ELO CN,Eloro Resources Ltd,,,1642952.0,1389051.59,0.05,USD,,,,equity,web_csv
+2026-12-21,SILJ,EUR,EURO,,,1632955.7,1743828.3,0.07,USD,,,,fx,web_csv
+2026-12-21,SILJ,EXK,Endeavour Silver Corp,CA29258Y1034,,15833583.0,136010477.97,5.3,USD,,,,equity,web_csv
+2026-12-21,SILJ,FF CN,First Mining Gold Corp,CA3208901064,,40461194.0,17664970.35,0.69,USD,,,,equity,web_csv
+2026-12-21,SILJ,FNV,Franco-Nevada Corp,CA3518581051,,293805.0,73530577.35,2.86,USD,,,,fx,web_csv
+2026-12-21,SILJ,FPC CN,Falco Resources Ltd,,,3497372.0,811933.21,0.03,USD,,,,equity,web_csv
+2026-12-21,SILJ,FRES LN,Fresnillo PLC,GB00B2QPKJ12,,714708.0,20501635.0,0.8,USD,,,,equity,web_csv
+2026-12-21,SILJ,GBP,BRITISH POUNDS,,,-2371.74,-3030.47,0.0,USD,,,,fx,web_csv
+2026-12-21,SILJ,GGD CN,GoGold Resources Inc,CA38045Y1025,,6640258.0,13114854.68,0.51,USD,,,,equity,web_csv
+2026-12-21,SILJ,GSVR CN,Guanajuato Silver Co Ltd,CA40066W1068,,11634687.0,1652883.46,0.06,USD,,,,equity,web_csv
+2026-12-21,SILJ,HL,Hecla Mining Co,US4227041062,,20104926.0,235227634.2,9.16,USD,,,,equity,web_csv
+2026-12-21,SILJ,HOC LN,Hochschild Mining PLC,GB00B1FW5029,,5916482.0,30979828.57,1.21,USD,,,,equity,web_csv
+2026-12-21,SILJ,HYMC,Hycroft Mining Holding Corp,US44862P2083,,4475168.0,74690553.92,2.91,USD,,,,equity,web_csv
+2026-12-21,SILJ,IAUX,i-80 Gold Corp,CA44955L1067,,13839005.0,14392565.2,0.56,USD,,,,equity,web_csv
+2026-12-21,SILJ,IPT CN,IMPACT Silver Corp,,,5529014.0,728006.0,0.03,USD,,,,equity,web_csv
+2026-12-21,SILJ,IVR AU,Investigator Silver Ltd,,,61666999.0,1634957.26,0.06,USD,,,,equity,web_csv
+2026-12-21,SILJ,KGH PW,KGHM Polska Miedz SA,PLKGHM000017,,320735.0,18002799.44,0.7,USD,,,,equity,web_csv
+2026-12-21,SILJ,KUYA CN,Kuya Silver Corp,,,1823305.0,461196.34,0.02,USD,,,,equity,web_csv
+2026-12-21,SILJ,LMCU CN,Lumina Metals Corp,,,1648425.0,6831310.81,0.27,USD,,,,equity,web_csv
+2026-12-21,SILJ,MFRISCOA MF,Minera Frisco SAB de CV,,,2810489.0,2517482.06,0.1,USD,,,,equity,web_csv
+2026-12-21,SILJ,MKR AU,Manuka Resources Ltd,,,39843169.0,592586.08,0.02,USD,,,,equity,web_csv
+2026-12-21,SILJ,MUX,McEwen Inc,US58039P3055,,1418197.0,14125242.12,0.55,USD,,,,equity,web_csv
+2026-12-21,SILJ,NEWP,New Pacific Metals Corp,CA64782A1075,,3890338.0,16028192.56,0.62,USD,,,,equity,web_csv
+2026-12-21,SILJ,OM CN,Osisko Metals Inc,CA6882741094,,14872152.0,11130924.57,0.43,USD,,,,equity,web_csv
+2026-12-21,SILJ,OR,OR Royalties Inc,CA68390D1069,,2835871.0,97695755.95,3.81,USD,,,,equity,web_csv
+2026-12-21,SILJ,PAAS,Pan American Silver Corp,CA6979001089,,1839035.0,62232944.4,2.42,USD,,,,equity,web_csv
+2026-12-21,SILJ,PE&OLES* MM,Industrias Penoles SAB de CV,MXP554091415,,346901.0,11463701.32,0.45,USD,,,,equity,web_csv
+2026-12-21,SILJ,PEN,PERUVIAN SOL,,,804.53,231.49,0.0,USD,,,,fx,web_csv
+2026-12-21,SILJ,PML CN,Panoro Minerals Ltd,,,4847224.0,2519347.19,0.1,USD,,,,equity,web_csv
+2026-12-21,SILJ,PPTA,Perpetua Resources Corp,CA7142661031,,4468926.0,71726262.3,2.79,USD,,,,equity,web_csv
+2026-12-21,SILJ,PZG,Paramount Gold Nevada Corp,,,2543602.0,2474416.03,0.1,USD,,,,equity,web_csv
+2026-12-21,SILJ,RGLD,Royal Gold Inc,US7802871084,,163278.0,41859580.86,1.63,USD,,,,equity,web_csv
+2026-12-21,SILJ,SA,Seabridge Gold Inc,CA8119271028,,3438694.0,74069468.76,2.89,USD,,,,equity,web_csv
+2026-12-21,SILJ,SBMT,Silver Bow Mining Corp,,,736245.0,4321758.15,0.17,USD,,,,equity,web_csv
+2026-12-21,SILJ,SCZ CN,Santacruz Silver Mining Ltd,,,1342083.0,11439792.72,0.45,USD,,,,equity,web_csv
+2026-12-21,SILJ,SIND,Sinda Ltd,KYG815691087,,2064921.0,25811512.5,1.01,USD,,,,equity,web_csv
+2026-12-21,SILJ,SKE CN,Skeena Resources Ltd,CA83056P7157,,2454265.0,70039246.5,2.73,USD,,,,equity,web_csv
+2026-12-21,SILJ,SM CN,Sierra Madre Gold And Silver Ltd,,,1892512.0,1639390.16,0.06,USD,,,,equity,web_csv
+2026-12-21,SILJ,SOSI1 FH,Sotkamo Silver AB,,,10132321.0,2596865.77,0.1,USD,,,,equity,web_csv
+2026-12-21,SILJ,SSMR,Sunshine Silver Mining & Refining Co,US8678661054,,3797534.0,51000881.62,1.99,USD,,,,equity,web_csv
+2026-12-21,SILJ,SSRM,SSR Mining Inc,CA7847301032,,4795613.0,117684343.02,4.58,USD,,,,equity,web_csv
+2026-12-21,SILJ,SVL AU,Silver Mines Ltd,,,61051671.0,1223852.23,0.05,USD,,,,equity,web_csv
+2026-12-21,SILJ,SVM,Silvercorp Metals Inc,CA82835P1036,,8519096.0,59122526.24,2.3,USD,,,,equity,web_csv
+2026-12-21,SILJ,SVRS CN,Silver Storm Mining Ltd,CA82825J1093,,11109677.0,2771644.99,0.11,USD,,,,equity,web_csv
+2026-12-21,SILJ,TFPM,Triple Flag Precious Metals Corp,CA89679M1041,,2584029.0,77830953.48,3.03,USD,,,,equity,web_csv
+2026-12-21,SILJ,TLG CN,Troilus Mining Corp,CA89688V1031,,16094871.0,14053733.51,0.55,USD,,,,equity,web_csv
+2026-12-21,SILJ,TMQ,Trilogy Metals Inc,,,7086026.0,8715811.98,0.34,USD,,,,equity,web_csv
+2026-12-21,SILJ,TUD CN,Tudor Gold Corp,,,6004214.0,1976439.12,0.08,USD,,,,equity,web_csv
+2026-12-21,SILJ,TUO CN,Teuton Resources Corp,,,42632.0,30430.33,0.0,USD,,,,equity,web_csv
+2026-12-21,SILJ,TV CN,Trevali Mining Corp,,,967999.0,0.0,0.0,USD,,,,derivative,web_csv
+2026-12-21,SILJ,USAS,Americas Gold & Silver Corp,CA03062D8035,,15441895.0,31347046.85,1.22,USD,,,,equity,web_csv
+2026-12-21,SILJ,VOLCABC1 PE,Volcan Cia Minera SAA,,,13284390.0,2446269.49,0.1,USD,,,,equity,web_csv
+2026-12-21,SILJ,VZLA,Vizsla Silver Corp,CA92859G6085,,17353912.0,55879596.64,2.18,USD,,,,equity,web_csv
+2026-12-21,SILJ,WAM CN,Alaska Silver Corp,,,1094311.0,356428.39,0.01,USD,,,,equity,web_csv
+2026-12-21,SILJ,WPM,Wheaton Precious Metals Corp,CA9628791027,,1295140.0,172797578.8,6.73,USD,,,,equity,web_csv
+2026-12-21,SILJ,WRN,Western Copper & Gold Corp,,,6980481.0,8236967.58,0.32,USD,,,,equity,web_csv
+2026-12-21,SILJ,WVM CN,West Vault Mining Inc,,,17078.0,17634.25,0.0,USD,,,,equity,web_csv
+2026-12-21,SILJ,Cash&Other,Cash & Other,CASH,,-873210.7,-873210.7,-0.03,USD,,,,cash,web_csv

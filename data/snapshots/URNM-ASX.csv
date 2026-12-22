@@ -4759,3 +4759,40 @@ as_of_date,etf_ticker,constituent_ticker,constituent_name,isin,sedol,shares_held
 2026-12-17,URNM-ASX,"Total weights may not add up to 100% due to rounding or immateriality. Holdings, weights and values are subject to change.",,,,,,,AUD,,,,derivative,web_csv
 2026-12-17,URNM-ASX,"Betashares makes no representation or warranty of any kind, either express or implied, with respect to the holdings data,",,,,,,,AUD,,,,derivative,web_csv
 2026-12-17,URNM-ASX,"its timeliness, the information's use or any other matter.",,,,,,,AUD,,,,derivative,web_csv
+2026-12-21,URNM-ASX,U-U CT,SPROTT PHYSICAL URANIUM TRUST,,,1942062.0,52271078.37,16.72330897,AUD,,,Equities,equity,web_csv
+2026-12-21,URNM-ASX,CCJ UN,CAMECO CORP,,,455468.0,47287263.24,15.12881575,AUD,Energy,Canada,Equities,equity,web_csv
+2026-12-21,URNM-ASX,NXE UN,NEXGEN ENERGY LTD,,,4066571.0,46743635.84,14.95489071,AUD,Energy,Canada,Equities,equity,web_csv
+2026-12-21,URNM-ASX,KAP LI,NAC KAZATOMPROM JSC,,,418996.0,35249894.61,11.27764908,AUD,Energy,Kazakhstan,Equities,equity,web_csv
+2026-12-21,URNM-ASX,UEC UA,URANIUM ENERGY CORP,,,3138777.0,27228527.75,8.71133898,AUD,Energy,United States,Equities,equity,web_csv
+2026-12-21,URNM-ASX,PDN AT,PALADIN ENERGY LTD,,,2852458.0,21222287.52,6.78973693,AUD,Energy,Australia,Equities,equity,web_csv
+2026-12-21,URNM-ASX,DNN UA,DENISON MINES CORP,,,5806640.0,17715172.88,5.66769079,AUD,Energy,Canada,Equities,equity,web_csv
+2026-12-21,URNM-ASX,UUUU UA,ENERGY FUELS INC/CANADA,,,1683918.0,15100774.67,4.83125522,AUD,Energy,United States,Equities,equity,web_csv
+2026-12-21,URNM-ASX,YCA LN,YELLOW CAKE PLC,,,1416605.0,14667996.65,4.69279471,AUD,Industrials,Britain,Equities,equity,web_csv
+2026-12-21,URNM-ASX,1164 HK,CGN MINING CO LTD,,,19054250.0,7386240.16,2.36311131,AUD,Energy,China,Equities,equity,web_csv
+2026-12-21,URNM-ASX,BMN AT,BANNERMAN ENERGY LTD,,,1402361.0,5609444.0,1.79465334,AUD,Energy,Australia,Equities,equity,web_csv
+2026-12-21,URNM-ASX,DYL AT,DEEP YELLOW LTD,,,5835986.0,4522889.15,1.44702721,AUD,Energy,Australia,Equities,equity,web_csv
+2026-12-21,URNM-ASX,BOE AT,BOSS ENERGY LTD,,,2525086.0,4115890.18,1.31681429,AUD,Energy,Australia,Equities,equity,web_csv
+2026-12-21,URNM-ASX,ISO CT,ISOENERGY LTD,,,275163.0,2792021.44,0.89326332,AUD,Energy,Canada,Equities,equity,web_csv
+2026-12-21,URNM-ASX,SASK CV,ATHA ENERGY CORP,,,2232115.0,1841560.65,0.58917835,AUD,Energy,Canada,Equities,equity,web_csv
+2026-12-21,URNM-ASX,URG UA,UR-ENERGY INC,,,2365423.0,1327042.39,0.42456633,AUD,Energy,United States,Equities,equity,web_csv
+2026-12-21,URNM-ASX,AGE AT,ALLIGATOR ENERGY LTD,,,27806725.0,973235.38,0.31137134,AUD,Energy,Australia,Equities,equity,web_csv
+2026-12-21,URNM-ASX,MGA CT,MEGA URANIUM LTD,,,2175589.0,955739.3,0.30577375,AUD,Energy,Canada,Equities,equity,web_csv
+2026-12-21,URNM-ASX,AEU AT,ATOMIC EAGLE LTD,,,1803196.0,883566.04,0.28268305,AUD,Energy,Australia,Equities,equity,web_csv
+2026-12-21,URNM-ASX,GLO CT,GLOBAL ATOMIC CORP,,,3029596.0,876450.14,0.28040643,AUD,Materials,Canada,Equities,equity,web_csv
+2026-12-21,URNM-ASX,EU CV,ENCORE ENERGY CORP,,,1202792.0,708813.46,0.22677371,AUD,Energy,Canada,Equities,equity,web_csv
+2026-12-21,URNM-ASX,LOT AT,LOTUS RESOURCES LTD,,,3518514.0,615739.95,0.19699631,AUD,Energy,Australia,Equities,equity,web_csv
+2026-12-21,URNM-ASX,ARN CT,ASARIAN ENERGY LTD,,,1554166.0,582833.07,0.18646827,AUD,Energy,Canada,Equities,equity,web_csv
+2026-12-21,URNM-ASX,LAM CT,LARAMIDE RESOURCES LTD,,,1349671.0,549528.53,0.17581301,AUD,Energy,Canada,Equities,equity,web_csv
+2026-12-21,URNM-ASX,PEN AT,PENINSULA ENERGY LTD,,,2977204.0,521010.7,0.16668917,AUD,Energy,Australia,Equities,equity,web_csv
+2026-12-21,URNM-ASX,CXU AT,CAULDRON ENERGY LTD,,,7818919.0,445678.38,0.14258779,AUD,Energy,Australia,Equities,equity,web_csv
+2026-12-21,URNM-ASX,NUCL UR,EAGLE NUCLEAR ENERGY CORP,,,89325.0,282151.39,0.0902699,AUD,Energy,United States,Equities,equity,web_csv
+2026-12-21,URNM-ASX,V CV,VERDERA ENERGY CORP,,,69162.0,19267.25,0.00616425,AUD,Energy,Canada,Equities,equity,web_csv
+2026-12-21,URNM-ASX,USD,USD - UNITED STATES DOLLAR,CASH,,67524.28,104043.57,0.0332871,AUD,,,Cash,cash,web_csv
+2026-12-21,URNM-ASX,AUD,AUD - AUSTRALIA DOLLAR,CASH,,28812.9,28812.9,0.00921823,AUD,,,Cash,cash,web_csv
+2026-12-21,URNM-ASX,GBP,GBP - BRITISH POUND,CASH,,8891.44,17502.83,0.00559976,AUD,,,Cash,cash,web_csv
+2026-12-21,URNM-ASX,HKD,HKD - HONG KONG DOLLAR,CASH,,27099.16,5332.38,0.00170601,AUD,,,Cash,cash,web_csv
+2026-12-21,URNM-ASX,EUR,EUR - EURO,CASH,,0.27,0.45,1.4e-07,AUD,,,Cash,cash,web_csv
+2026-12-21,URNM-ASX,CAD,CAD - CANADA DOLLAR,CASH,,-81399.08,-87216.41,-0.02790352,AUD,,,Cash,cash,web_csv
+2026-12-21,URNM-ASX,"Total weights may not add up to 100% due to rounding or immateriality. Holdings, weights and values are subject to change.",,,,,,,AUD,,,,derivative,web_csv
+2026-12-21,URNM-ASX,"Betashares makes no representation or warranty of any kind, either express or implied, with respect to the holdings data,",,,,,,,AUD,,,,derivative,web_csv
+2026-12-21,URNM-ASX,"its timeliness, the information's use or any other matter.",,,,,,,AUD,,,,derivative,web_csv
